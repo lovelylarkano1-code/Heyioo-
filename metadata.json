@@ -1,0 +1,8 @@
+{
+  "name": "Heyioo",
+  "description": "Secure end-to-end encrypted messaging with voice & video calls, group chat management, file sharing, and cross-device sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
